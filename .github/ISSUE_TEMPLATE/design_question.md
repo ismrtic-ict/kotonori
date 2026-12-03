@@ -1,6 +1,6 @@
 ---
 name: 設計の質問・検討
-about: 言祝の設計について質問や検討事項を記録します
+about: 「言祝」の設計について質問や検討事項を記録します
 title: "[設計] "
 labels: discussion
 assignees: ""
