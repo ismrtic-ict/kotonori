@@ -1,6 +1,6 @@
 ---
 name: 機能の提案
-about: 言祝への機能追加や改善を提案します
+about: 「言祝」への機能追加や改善を提案します
 title: "[提案] "
 labels: enhancement
 assignees: ""
