@@ -2,7 +2,7 @@
 name: 機能の提案
 about: 「言祝」への機能追加や改善を提案します
 title: "[提案] "
-labels: enhancement
+labels: 機能改善
 assignees: ""
 ---
 
