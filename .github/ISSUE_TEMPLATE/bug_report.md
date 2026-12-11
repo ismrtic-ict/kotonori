@@ -2,7 +2,7 @@
 name: 不具合の報告
 about: 言祝の仕様や処理系に問題がある場合に報告します
 title: "[不具合] "
-labels: bug
+labels: 不具合
 assignees: ""
 ---
 
